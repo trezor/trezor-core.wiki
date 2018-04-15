@@ -3,7 +3,7 @@
 This wiki page try to show you the basic steps to put up and running the Trezor Model "T" awesome emulator.
 
 [NOTE]
-You can jump to https://github.com/trezor/trezor-core/blob/master/docs/build.md[Build instructions] for more detailed instructions.
+You can jump to https://github.com/trezor/trezor-core/blob/master/docs/build.md[Build instructions] for more detailed build instructions.
 
 Try the following steps from a *bash* interpreter;
 
