@@ -5,8 +5,7 @@ This wiki page try to show you the basic steps to put up and running the Trezor 
 . clone this repo
 . make vendor
 . make emu
-. Install Trezor Bridge in your development computer
-. sudo systemctl stop trezord
+. If you have installed the Trezor Bridge in your development computer, stop the service with 'sudo systemctl stop trezord'
 . trezord -e 21324
 . cd /path/to/the/git/trezor-core
 . ./emu.sh
