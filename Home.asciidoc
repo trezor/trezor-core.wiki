@@ -1,4 +1,4 @@
-Welcome to the trezor-core wiki!
+== Welcome to the trezor-core wiki!
 
 - link:/trezor/trezor-core/wiki/Running-the-Emulator-in-a-Linux-machine[Basic steps to put up and running the Trezor Model]
 
