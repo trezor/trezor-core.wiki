@@ -1,5 +1,5 @@
 == Welcome to the trezor-core wiki!
 
-- link:/trezor/trezor-core/wiki/Running-the-Trezor-core-Emulator[Basic steps to put up and running the Trezor Model "T" Emulator]
+- link:/trezor/trezor-core/wiki/Running-the-Trezor-core-Emulator[Trezor Model "T" Emulator: Basic steps to put it up and running]
 
 
