@@ -10,6 +10,7 @@ Try the following steps from a *bash* interpreter;
 . Clone this repo
 . Move to the cloned repo folder `cd /path/to/the/git/trezor-core`
 . `make vendor`
+. Jump to https://github.com/trezor/trezor-core/blob/master/docs/build.md[Build instructions] for pip3 and system requirements instalation.
 . `make build_unix`
 . Install the https://beta-wallet.trezor.io/#/bridge[Trezor Bridge] in your development computer
 . Stop the Trezor Bridge service with `sudo systemctl stop trezord`
