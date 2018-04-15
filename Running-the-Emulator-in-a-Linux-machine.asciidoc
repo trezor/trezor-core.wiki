@@ -2,6 +2,9 @@
 
 This wiki page try to show you the basic steps to put up and running the Trezor Model "T" awesome emulator.
 
+[NOTE]
+You can jump to https://github.com/trezor/trezor-core/blob/master/docs/build.md[Build instructions] for more detailed instructions.
+
 Try the following steps from a *bash* interpreter;
 
 . Clone this repo
@@ -18,6 +21,8 @@ image::https://github.com/trezor/trezor-core/raw/master/docs/emulator.jpg[Trezor
 From here it is possible to launch commands from the `trezorctl` tool (`list_coins`, `recovery_device`, etc) and even operate from the https://beta-wallet.trezor.io[Trezor web wallet]
 
 If you want to work with Testnet from the https://beta-wallet.trezor.io[Trezor web wallet], you should change the "_Bitcore Server URL_" to `https://testnet-bitcore1.trezor.io/` from the "_Application Settings_".
+
+
 
 
 
