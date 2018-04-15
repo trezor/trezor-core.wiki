@@ -13,6 +13,8 @@ Try the following/execute steps from a *bash* interpreter;
 . Execute `trezord -e 21324`
 . `./emu.sh`
 
+image::https://github.com/trezor/trezor-core/raw/master/docs/emulator.jpg[Trezor Model "T" Emulator]
+
 From here it is possible to launch commands from the `trezorctl` tool (`list_coins`, `recovery_device`, etc) and even operate from the https://beta-wallet.trezor.io[Trezor web wallet]
 
 If you want to work with Testnet from the https://beta-wallet.trezor.io[Trezor web wallet], you should change the "_Bitcore Server URL_" to `https://testnet-bitcore1.trezor.io/` from the "_Application Settings_".
