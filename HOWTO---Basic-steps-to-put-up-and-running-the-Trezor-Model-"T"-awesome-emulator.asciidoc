@@ -1,0 +1,17 @@
+# Basic steps to run Trezor Model "T" emulator
+
+This wiki page try to show you the basic steps to put up and running the Trezor Model "T" awesome emulator.
+
+. clone this repo
+. make vendor
+. make emu
+. Install Trezor Bridge in your development computer
+. sudo systemctl stop trezord
+. trezord -e 21324
+. cd /path/to/the/git/trezor-core
+. ./emu.sh
+
+From here it is possible to launch commands from the trezorctl tool (list_coins, recovery_device, etc) and even operate from the https://beta-wallet.trezor.io[Trezor web wallet]
+
+
+
