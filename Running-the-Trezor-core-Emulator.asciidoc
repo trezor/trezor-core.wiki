@@ -1,4 +1,4 @@
-# Basic steps to run Trezor Model "T" emulator in Linux
+# Basic steps to run Trezor Model "T" emulator
 
 This wiki page try to show you the basic steps to put up and running the Trezor Model "T" awesome emulator.
 
