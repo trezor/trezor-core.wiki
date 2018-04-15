@@ -8,7 +8,7 @@ Try the following steps from a *bash* interpreter;
 . Move to the cloned repo folder `cd /path/to/the/git/trezor-core`
 . `make vendor`
 . `make build_unix`
-. Install the Trezor Bridge in your development computer
+. Install the https://beta-wallet.trezor.io/#/bridge[Trezor Bridge] in your development computer
 . Stop the Trezor Bridge service with `sudo systemctl stop trezord`
 . Execute `trezord -e 21324`
 . `./emu.sh`
