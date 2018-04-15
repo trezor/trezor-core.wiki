@@ -2,7 +2,7 @@
 
 This wiki page try to show you the basic steps to put up and running the Trezor Model "T" awesome emulator.
 
-Try the following/execute steps from a *bash* interpreter;
+Try the following steps from a *bash* interpreter;
 
 . Clone this repo
 . Move to the cloned repo folder `cd /path/to/the/git/trezor-core`
