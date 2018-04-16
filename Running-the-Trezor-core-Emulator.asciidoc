@@ -12,16 +12,16 @@ Try the following steps from a *bash* interpreter;
 . `make vendor`
 . Jump to https://github.com/trezor/trezor-core/blob/master/docs/build.md[Build instructions] for pip3 and system requirements instalation.
 . `make build_unix`
-. Install the https://beta-wallet.trezor.io/#/bridge[Trezor Bridge] in your development computer
-. Stop the Trezor Bridge service with `sudo systemctl stop trezord`
-. Execute `trezord -e 21324`
+. Install https://beta-wallet.trezor.io/#/bridge[Trezor Bridge]
+. Stop Trezor Bridge service with `sudo systemctl stop trezord`
+. Execute `trezord -e 21324`, where 21324 is the UDP port to communicate with the Emulator.
 . `./emu.sh`
 
 image::https://github.com/trezor/trezor-core/raw/master/docs/emulator.jpg[Trezor Model "T" Emulator]
 
-From here it is possible to launch commands from the `trezorctl` tool (`list_coins`, `recovery_device`, etc) and even operate from the https://beta-wallet.trezor.io[Trezor web wallet]
+From here you can launch commands from the `trezorctl` tool (like `list_coins`, `recovery_device`, etc) and even operate from the https://beta-wallet.trezor.io[Trezor web wallet] as you do with hardware device.
 
-If you want to work with Testnet from the https://beta-wallet.trezor.io[Trezor web wallet], you should change the "_Bitcore Server URL_" to `https://testnet-bitcore1.trezor.io/` from the "_Application Settings_".
+If you need to work with *Testnet* from the https://beta-wallet.trezor.io[Trezor web wallet], you should change the "_Bitcore Server URL_" to `https://testnet-bitcore1.trezor.io/` from the "_Application Settings_".
 
 
 
